@@ -1,18 +1,21 @@
 # Hi, I'm Adham 👋
 
-Backend developer working mainly with **Java & Spring Boot**. I like building systems that stay
-correct when things go wrong: distributed transactions, payments, concurrency and the tests that
-prove it.
+I'm a junior backend developer based in Cairo, Egypt. I mainly work with **Java and Spring Boot**, and I'm looking for a junior backend role.
 
-**Stack:** Java 21 · Spring Boot · Kafka · PostgreSQL · Redis · Docker · React + TypeScript ·
-also PHP/Laravel and Python/Flask
+I learn by building projects and working through the problems that come up along the way: two people booking the same seat, a payment arriving after an order is cancelled, or a message being delivered twice. I like figuring out how to handle those cases and writing tests to check the behavior.
+
+**Stack:** Java 21 · Spring Boot · PostgreSQL · Apache Kafka · Redis · Docker · JUnit / Testcontainers · React + TypeScript · PHP/Laravel · Python/Flask
 
 ## Projects
 
-| Project | What it shows |
+| Project | What I worked on |
 |---|---|
-| [**Order Processing Microservices**](https://github.com/besko2002/order-processing-microservices) | Six Spring Boot microservices over **Kafka**: orchestrated saga with compensation, transactional outbox, idempotent consumers, JWT gateway with rate limiting, Stripe checkout, Prometheus/Grafana/Jaeger. React storefront. 560+ tests with Testcontainers. |
-| [**HR Management System**](https://github.com/besko2002/hr-management-system) | Spring Boot + React HR platform: org hierarchy with recursive CTEs, leave approval state machine, attendance rules, role- and position-based access control. |
-| [**Movie Reservation System**](https://github.com/besko2002/movie-reservation-system) | Cinema booking as a modular monolith: timed seat holds, Stripe payments and refunds, React booking site. |
-| [**School Gradebook**](https://github.com/besko2002/school-gradebook) | Laravel + PostgreSQL school portal: lessons, timed quizzes, weighted gradebooks with immutable publication. |
-| [**Image Colorization**](https://github.com/besko2002/full-stack-image-colorization) | Flask + PyTorch web app that colorizes black-and-white photos, with JWT auth. |
+| [**Order Processing Microservices**](https://github.com/besko2002/order-processing-microservices) | An order flow across six Spring Boot services using **Kafka**. I worked on Saga compensation, a transactional outbox, idempotent consumers, Stripe checkout, and a JWT gateway with Redis rate limiting. Includes Prometheus/Grafana/Jaeger, 463 backend tests with Testcontainers, and 98 frontend tests. |
+| [**Movie Reservation System**](https://github.com/besko2002/movie-reservation-system) | A cinema booking REST API built as a modular monolith. Timed seat holds and a PostgreSQL partial unique index prevent double-booking; signature-verified Stripe webhooks confirm payments and trigger refunds when needed. |
+| [**HR Management System**](https://github.com/besko2002/hr-management-system) | A Spring Boot + React HR platform with recursive CTEs for the org hierarchy, manager-scoped leave approvals, and an idempotent monthly payroll engine. Payroll uses `BigDecimal` and immutable payslip snapshots, with PDF and Excel exports. |
+| [**School Gradebook**](https://github.com/besko2002/school-gradebook) | A Laravel + PostgreSQL school portal with role-based access, CSV roster import with dry-run validation, term rollover that preserves history, audited grade revisions, and 115 automated tests. |
+| [**Image Colorization**](https://github.com/besko2002/full-stack-image-colorization) | A Flask + PyTorch backend for colorizing black-and-white photos, with JWT authentication and access-controlled uploads and results. Inference requires a separately supplied trained checkpoint; setup details are in the README. |
+
+## Contact
+
+- **Email:** [eadham517@gmail.com](mailto:eadham517@gmail.com)
